@@ -1,0 +1,93 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  margin: 20px;
+}
+
+table {
+  border-collapse: collapse;
+  width: 100%;
+  text-align: center;
+}
+
+thead {
+  background-image: linear-gradient(to bottom, #e3f2fd, #bbdefb);
+}
+
+th, td {
+  padding: 10px 12px;
+}
+
+/* Gradiente verticale pe rânduri (ca în exemplul oficial) */
+tr[class="read"] {
+  background-image: linear-gradient(to bottom, #e8f8e8, #b2ebb2);
+}
+
+tr[class="to-read"] {
+  background-image: linear-gradient(to bottom, #f5f5f5, #dcdcdc);
+}
+
+tr[class="in-progress"] {
+  background-image: linear-gradient(to bottom, #fff5e6, #ffd89b);
+}
+
+/* Toate elementele span setate pe inline-block */
+span {
+  display: inline-block;
+}
+
+/* Insignele de status rotunjite (tip pill) */
+tr[class="to-read"] span[class="status"] {
+  border: 1px solid #888;
+  border-radius: 20px;
+  background-image: linear-gradient(to bottom, #ffffff, #cccccc);
+}
+
+tr[class="read"] span[class="status"] {
+  border: 1px solid #2e8b57;
+  border-radius: 20px;
+  background-image: linear-gradient(to bottom, #98fb98, #3cb371);
+}
+
+tr[class="in-progress"] span[class="status"] {
+  border: 1px solid #d97706;
+  border-radius: 20px;
+  background-image: linear-gradient(to bottom, #ffe082, #ffa726);
+}
+
+/* Dimensiuni și aliniere pentru .status și [class^="rate"] */
+span[class="status"],
+span[class^="rate"] {
+  height: 1.8rem;
+  width: 6.5rem;
+  padding: 0.25rem;
+  line-height: 1.2rem;
+  vertical-align: middle;
+}
+
+/* Bulinele de rating goale */
+span[class^="rate"] > span {
+  border: 1px solid #666;
+  border-radius: 50%;
+  margin: 0 2px;
+  height: 1rem;
+  width: 1rem;
+  background-color: #f0f0f0;
+  vertical-align: middle;
+}
+
+/* Bulinele umplute cu gradient galben-auriu (1, 2 și 3 stele) */
+span[class~="one"] span:first-child {
+  background-image: linear-gradient(to bottom, #fff176, #fbc02d);
+}
+
+span[class~="two"] span:nth-child(-n+2) {
+  background-image: linear-gradient(to bottom, #fff176, #fbc02d);
+}
+
+span[class~="three"] span {
+  background-image: linear-gradient(to bottom, #fff176, #fbc02d);
+}
